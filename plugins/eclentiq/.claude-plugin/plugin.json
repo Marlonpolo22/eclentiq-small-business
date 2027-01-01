@@ -1,0 +1,7 @@
+{
+  "name": "eclentiq",
+  "version": "0.8.1",
+  "description": "EclentiQ Small Business: bring one business problem, get told what AI should and shouldn't do, and get a step-by-step plan to solve it.",
+  "author": { "name": "EclentiQ Small Business" },
+  "license": "CC-BY-NC-SA-4.0"
+}
