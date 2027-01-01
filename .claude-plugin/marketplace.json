@@ -1,0 +1,12 @@
+{
+  "name": "eclentiq-small-business",
+  "description": "EclentiQ Small Business: a free AI assistant that helps small businesses decide what AI should and shouldn't do.",
+  "owner": { "name": "EclentiQ Small Business" },
+  "plugins": [
+    {
+      "name": "eclentiq",
+      "source": "./plugins/eclentiq",
+      "description": "Bring one business problem, get told what AI should and shouldn't do, and get a step-by-step plan to solve it."
+    }
+  ]
+}
