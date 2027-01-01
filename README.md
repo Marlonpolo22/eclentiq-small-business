@@ -6,6 +6,16 @@ EclentiQ is a free plugin for Claude. You describe one problem in your business.
 
 You need a Claude account. Plugins are available on all Claude plans.
 
+## See it work
+
+[![Watch the three-minute walkthrough, with sound](images/walkthrough-play.jpg)](https://marlonpolo22.github.io/eclentiq-small-business/)
+
+**[▶ Watch the walkthrough with sound](https://marlonpolo22.github.io/eclentiq-small-business/)** (about 3 minutes)
+
+The café is invented and its owner is played by AI. EclentiQ's replies are real, from one test conversation, and shortened. The voices are computer-generated.
+
+**[📄 Read the plan it wrote for the café (PDF)](media/cafe-plan.pdf)**
+
 ## Install it
 
 1. **Download** the file above. Keep it as a zip: don't open or unpack it. Safari on a Mac may unpack it for you. If it does, use [the option without a download](#install-without-downloading).
